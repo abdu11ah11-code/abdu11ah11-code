@@ -20,3 +20,4 @@ Python · PyTorch · Hugging Face Transformers · Presidio · ONNX · scikit-lea
 
 ## 📫 Contact
 Open to collaboration on AI/ML projects.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-59b2b1381).
