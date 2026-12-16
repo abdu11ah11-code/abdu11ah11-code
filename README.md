@@ -4,6 +4,8 @@ AI/ML engineer based in Lahore, Pakistan. I build practical machine-learning
 systems, with a focus on NLP, privacy-preserving AI for healthcare, and
 accessibility.
 
+🌐 **Portfolio:** [abdu11ah11-code.github.io](https://abdu11ah11-code.github.io)
+
 ## 🔭 Featured projects
 
 **[PrivyMed AI](https://github.com/abdu11ah11-code/privymedAI)**
