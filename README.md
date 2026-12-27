@@ -3,7 +3,7 @@
 AI/ML engineer based in Lahore, Pakistan. I build practical machine-learning
 systems, with a focus on NLP, privacy-preserving AI for healthcare, and
 accessibility.
-AI Lab instructor  
+AI Lab instructor  at @UMT
 
 
 ## 🔭 Featured projects
