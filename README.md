@@ -8,13 +8,12 @@ accessibility.
 
 ## 🔭 Featured projects
 
-Clinical-text de-identification research prototype. Compares regex and
+**[PrivyMed](https://github.com/thecipher-dev/privymedAI)** compares regex and
 Presidio baselines, a fine-tuned transformer, a local LLM and a hybrid system,
-all benchmarked on the same held-out test set using synthetic data.
+all benchmarked on the same held-out set of synthetic clinical notes for de-identification.
 
-**[Sign Language Recognition](https://github.com/abdu11ah11-code/Sign-language)**
-AI model for recognising American (ASL), Pakistani (PSL) and SSL sign
-languages, aimed at making communication more accessible.
+**[SignBridge](https://github.com/thecipher-dev/Sign-language)** translates signs into speech and turns text or speech into sign videos
+for American Sign Language (ASL) and Pakistan Sign Language (PSL).
 
 ## 🛠️ Tech stack
 Python · PyTorch · Hugging Face Transformers · Presidio · ONNX · scikit-learn · Git
