@@ -1,3 +1,9 @@
+<!-- pixel-room:start -->
+[![My pixel-art desk in Lahore with recent public commits, a changing sky and a sleeping cat](https://raw.githubusercontent.com/thecipher-dev/thecipher-dev/pixel-room-art/room.svg)](https://github.com/search?q=author%3Athecipher-dev+is%3Apublic&type=commits&s=committer-date&o=desc)
+
+<sub>Lahore weather from [Open-Meteo](https://open-meteo.com/) · My latest public commits · One book per primary language</sub>
+<!-- pixel-room:end -->
+
 # Hi, I'm Abdullah 👋
 
 AI/ML engineer based in Lahore, Pakistan. I build practical machine-learning
