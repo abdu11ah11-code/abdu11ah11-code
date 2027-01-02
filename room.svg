@@ -673,8 +673,8 @@
 <path fill="#774869" d="M398 38h1v1h-1z"/>
 <path fill="#774869" d="M399 32h1v1h-1z"/>
 <path fill="#774869" d="M404 27h1v1h-1z"/>
-<path fill="none" stroke="#282039" stroke-width="2" opacity="1" d="M410 38l3 -6"/>
-<path fill="none" stroke="#282039" stroke-width="1.5" opacity="1" d="M410 38l0 -10"/>
+<path fill="none" stroke="#282039" stroke-width="2" opacity="1" d="M410 38l-1 7"/>
+<path fill="none" stroke="#282039" stroke-width="1.5" opacity="1" d="M410 38l10 0"/>
 <path fill="#cf5564" d="M409 36h2v1h-2zM408 37h4v2h-4zM409 39h2v1h-2z"/>
 <path fill="#17132f" opacity="0.58" d="M369 94h123v9h-123z"/>
 <path fill="#141229" d="M382 96h4v12h-4zM381 97h9v3h-9z"/>
@@ -1286,5 +1286,5 @@
 </g>
 </g>
 </g>
-<metadata>{"commits":[["thecipher-dev","Add animated Lahore pixel room with hourly profile updates","a031a9e"],["FetalGuard-AI","Specify the Node.js versions supported by the locked Vite frontend","0649f3c"],["FetalGuard-AI-v2","Correct the Node.js prerequisite for the dashboard frontend","04e1ca4"],["ajaia-docs","Label sharing controls and announce save and sharing feedback","86647ff"],["FetalGuard-AI","Check that history searches stay within batch and date filters","6b1f4a6"],["thecipher-dev.github.io","Use the current profile repository name in the portfolio index","18a33e9"],["privymedAI","Align the redaction API guide with hybrid v2 and its v1 fallback","3f5301d"],["Sign-language","Clarify Python compatibility and shell-specific setup in the demo guide","c3ede3c"]],"languages":["Python","Jupyter Notebook","JavaScript"],"weather":{"city":"Lahore","kind":"overcast","day":false,"temp":10,"hour":1,"minute":0}}</metadata>
+<metadata>{"commits":[["thecipher-dev","Add animated Lahore pixel room with hourly profile updates","a031a9e"],["FetalGuard-AI","Specify the Node.js versions supported by the locked Vite frontend","0649f3c"],["FetalGuard-AI-v2","Correct the Node.js prerequisite for the dashboard frontend","04e1ca4"],["ajaia-docs","Label sharing controls and announce save and sharing feedback","86647ff"],["FetalGuard-AI","Check that history searches stay within batch and date filters","6b1f4a6"],["thecipher-dev.github.io","Use the current profile repository name in the portfolio index","18a33e9"],["privymedAI","Align the redaction API guide with hybrid v2 and its v1 fallback","3f5301d"],["Sign-language","Clarify Python compatibility and shell-specific setup in the demo guide","c3ede3c"]],"languages":["Python","Jupyter Notebook","JavaScript"],"weather":{"city":"Lahore","kind":"overcast","day":false,"temp":10,"hour":6,"minute":15}}</metadata>
 </svg>
