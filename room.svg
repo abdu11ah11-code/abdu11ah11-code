@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="496" viewBox="0 0 500 248" role="img" aria-labelledby="title desc" shape-rendering="crispEdges" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
-<title id="title">thecipher-dev • Lahore, overcast, 10°C</title>
+<title id="title">thecipher-dev • Lahore, overcast, 16°C</title>
 <desc id="desc">A pixel-art desk overlooking Lahore. A ginger cat naps by the monitor. Books: Python, Jupyter Notebook, JavaScript. Recent public commits: a031a9e thecipher-dev / Add animated Lahore pixel room with hourly profile updates | 0649f3c FetalGuard-AI / Specify the Node.js versions supported by the locked Vite frontend | 04e1ca4 FetalGuard-AI-v2 / Correct the Node.js prerequisite for the dashboard frontend | 86647ff ajaia-docs / Label sharing controls and announce save and sharing feedback | 6b1f4a6 FetalGuard-AI / Check that history searches stay within batch and date filters | 18a33e9 thecipher-dev.github.io / Use the current profile repository name in the portfolio index | 3f5301d privymedAI / Align the redaction API guide with hybrid v2 and its v1 fallback | c3ede3c Sign-language / Clarify Python compatibility and shell-specific setup in the demo guide</desc>
 <defs>
 <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
@@ -49,10 +49,10 @@
 <radialGradient id="sun"><stop stop-color="#ffeabe"/><stop offset="1" stop-color="#ffeabe" stop-opacity="0"/></radialGradient>
 <radialGradient id="shadow"><stop stop-color="#07091c"/><stop offset="1" stop-color="#07091c" stop-opacity="0"/></radialGradient>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0.000" stop-color="#1b2159"/>
-<stop offset="0.333" stop-color="#423f8e"/>
-<stop offset="0.667" stop-color="#94509a"/>
-<stop offset="1.000" stop-color="#fc927d"/>
+<stop offset="0.000" stop-color="#5c6c9f"/>
+<stop offset="0.333" stop-color="#929ad4"/>
+<stop offset="0.667" stop-color="#dab5d6"/>
+<stop offset="1.000" stop-color="#ffcfad"/>
 </linearGradient>
 <clipPath id="outside"><rect x="18" y="34" width="105" height="93"/></clipPath>
 <clipPath id="terminal"><rect x="149" y="70" width="202" height="66"/></clipPath>
@@ -369,45 +369,45 @@
 <path fill="url(#sky)" d="M18 34h105v93h-105z"/>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0;7 0;0 0" dur="16s" begin="-0s" calcMode="linear" repeatCount="indefinite"/>
-<path fill="#8176c1" opacity="0.7" d="M12 51h46v2h-46zM21 49h23v2h-23zM27 47h11v2h-11z"/>
-<path fill="#e39cdb" opacity="0.44" d="M9 54h49v1h-49z"/>
-<path fill="#8176c1" opacity="0.7" d="M49 44h46v2h-46zM58 42h23v2h-23zM64 40h11v2h-11z"/>
-<path fill="#e39cdb" opacity="0.44" d="M46 47h49v1h-49z"/>
-<path fill="#8176c1" opacity="0.7" d="M89 58h43v2h-43zM97 56h21v2h-21zM103 54h10v2h-10z"/>
-<path fill="#e39cdb" opacity="0.44" d="M86 61h46v1h-46z"/>
-<path fill="#8176c1" opacity="0.7" d="M18 75h28v2h-28zM23 73h14v2h-14zM27 71h7v2h-7z"/>
-<path fill="#e39cdb" opacity="0.44" d="M15 78h31v1h-31z"/>
-<path fill="#8176c1" opacity="0.7" d="M64 66h14v2h-14zM66 64h7v2h-7zM68 62h3v2h-3z"/>
-<path fill="#e39cdb" opacity="0.44" d="M61 69h17v1h-17z"/>
+<path fill="#ffffff" opacity="0.7" d="M12 51h46v2h-46zM21 49h23v2h-23zM27 47h11v2h-11z"/>
+<path fill="#fff4ef" opacity="0.44" d="M9 54h49v1h-49z"/>
+<path fill="#ffffff" opacity="0.7" d="M49 44h46v2h-46zM58 42h23v2h-23zM64 40h11v2h-11z"/>
+<path fill="#fff4ef" opacity="0.44" d="M46 47h49v1h-49z"/>
+<path fill="#ffffff" opacity="0.7" d="M89 58h43v2h-43zM97 56h21v2h-21zM103 54h10v2h-10z"/>
+<path fill="#fff4ef" opacity="0.44" d="M86 61h46v1h-46z"/>
+<path fill="#ffffff" opacity="0.7" d="M18 75h28v2h-28zM23 73h14v2h-14zM27 71h7v2h-7z"/>
+<path fill="#fff4ef" opacity="0.44" d="M15 78h31v1h-31z"/>
+<path fill="#ffffff" opacity="0.7" d="M64 66h14v2h-14zM66 64h7v2h-7zM68 62h3v2h-3z"/>
+<path fill="#fff4ef" opacity="0.44" d="M61 69h17v1h-17z"/>
 </g>
-<path fill="#78488f" opacity="0.8" d="M16 89h5v37h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M20 92h6v34h-6z"/>
-<path fill="#78488f" opacity="0.8" d="M24 90h7v36h-7z"/>
-<path fill="#78488f" opacity="0.8" d="M28 106h5v20h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M32 105h4v21h-4z"/>
-<path fill="#78488f" opacity="0.8" d="M36 103h5v23h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M40 105h7v21h-7z"/>
-<path fill="#78488f" opacity="0.8" d="M44 101h5v25h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M48 106h7v20h-7z"/>
-<path fill="#78488f" opacity="0.8" d="M52 97h5v29h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M56 94h7v32h-7z"/>
-<path fill="#78488f" opacity="0.8" d="M60 95h5v31h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M64 89h5v37h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M68 100h5v26h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M72 96h4v30h-4z"/>
-<path fill="#78488f" opacity="0.8" d="M76 104h6v22h-6z"/>
-<path fill="#78488f" opacity="0.8" d="M80 103h7v23h-7z"/>
-<path fill="#78488f" opacity="0.8" d="M84 94h4v32h-4z"/>
-<path fill="#78488f" opacity="0.8" d="M88 93h5v33h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M92 94h6v32h-6z"/>
-<path fill="#78488f" opacity="0.8" d="M96 92h5v34h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M100 98h6v28h-6z"/>
-<path fill="#78488f" opacity="0.8" d="M104 93h5v33h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M108 99h6v27h-6z"/>
-<path fill="#78488f" opacity="0.8" d="M112 107h5v19h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M116 106h5v20h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M120 98h5v28h-5z"/>
-<path fill="#78488f" opacity="0.8" d="M124 95h6v31h-6z"/>
+<path fill="#916bb5" opacity="0.8" d="M16 89h5v37h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M20 92h6v34h-6z"/>
+<path fill="#916bb5" opacity="0.8" d="M24 90h7v36h-7z"/>
+<path fill="#916bb5" opacity="0.8" d="M28 106h5v20h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M32 105h4v21h-4z"/>
+<path fill="#916bb5" opacity="0.8" d="M36 103h5v23h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M40 105h7v21h-7z"/>
+<path fill="#916bb5" opacity="0.8" d="M44 101h5v25h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M48 106h7v20h-7z"/>
+<path fill="#916bb5" opacity="0.8" d="M52 97h5v29h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M56 94h7v32h-7z"/>
+<path fill="#916bb5" opacity="0.8" d="M60 95h5v31h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M64 89h5v37h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M68 100h5v26h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M72 96h4v30h-4z"/>
+<path fill="#916bb5" opacity="0.8" d="M76 104h6v22h-6z"/>
+<path fill="#916bb5" opacity="0.8" d="M80 103h7v23h-7z"/>
+<path fill="#916bb5" opacity="0.8" d="M84 94h4v32h-4z"/>
+<path fill="#916bb5" opacity="0.8" d="M88 93h5v33h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M92 94h6v32h-6z"/>
+<path fill="#916bb5" opacity="0.8" d="M96 92h5v34h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M100 98h6v28h-6z"/>
+<path fill="#916bb5" opacity="0.8" d="M104 93h5v33h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M108 99h6v27h-6z"/>
+<path fill="#916bb5" opacity="0.8" d="M112 107h5v19h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M116 106h5v20h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M120 98h5v28h-5z"/>
+<path fill="#916bb5" opacity="0.8" d="M124 95h6v31h-6z"/>
 <path fill="#302a64" d="M31 112v-7h4v-3h3v-8h2V83h1V64h-1v-3h2v-4h1v-5h1v5h1v4h2v3h-1v19h1v11h2v8h3v3h4v7z"/>
 <path fill="#ffe299" d="M43 53h1v5h-1zM41 61h5v1h-5zM42 64h1v19h-1zM41 83h1v11h-1zM39 94h2v8h-2zM36 102h15v1h-15z"/>
 <path fill="#e59ac3" d="M40 66h7v1h-7zM40 74h7v1h-7zM40 82h7v1h-7zM38 94h11v1h-11zM32 105h23v1h-23z"/>
@@ -533,7 +533,7 @@
 <path fill="#181332" d="M36 139h68v2h2v11h-2v2h-68v-2h-2v-11h2z"/>
 <path fill="#383868" d="M37 140h66v2h2v9h-2v2h-66v-2h-2v-9h2z"/>
 <path fill="#151734" d="M38 141h64v2h2v7h-2v2h-64v-2h-2v-7h2z"/>
-<text x="70" y="149.5" fill="#b6eaff" text-anchor="middle" font-size="7.2" font-weight="700" shape-rendering="auto">LAHORE  10°C</text>
+<text x="70" y="149.5" fill="#b6eaff" text-anchor="middle" font-size="7.2" font-weight="700" shape-rendering="auto">LAHORE  16°C</text>
 </g>
 <path fill="#151326" d="M174 0h2v14h-2zM173 8h4v3h-4z"/>
 <path fill="#151326" d="M324 0h2v14h-2zM323 8h4v3h-4z"/>
@@ -673,8 +673,8 @@
 <path fill="#774869" d="M398 38h1v1h-1z"/>
 <path fill="#774869" d="M399 32h1v1h-1z"/>
 <path fill="#774869" d="M404 27h1v1h-1z"/>
-<path fill="none" stroke="#282039" stroke-width="2" opacity="1" d="M410 38l-1 7"/>
-<path fill="none" stroke="#282039" stroke-width="1.5" opacity="1" d="M410 38l10 0"/>
+<path fill="none" stroke="#282039" stroke-width="2" opacity="1" d="M410 38l3 -6"/>
+<path fill="none" stroke="#282039" stroke-width="1.5" opacity="1" d="M410 38l-10 0"/>
 <path fill="#cf5564" d="M409 36h2v1h-2zM408 37h4v2h-4zM409 39h2v1h-2z"/>
 <path fill="#17132f" opacity="0.58" d="M369 94h123v9h-123z"/>
 <path fill="#141229" d="M382 96h4v12h-4zM381 97h9v3h-9z"/>
@@ -1286,5 +1286,5 @@
 </g>
 </g>
 </g>
-<metadata>{"commits":[["thecipher-dev","Add animated Lahore pixel room with hourly profile updates","a031a9e"],["FetalGuard-AI","Specify the Node.js versions supported by the locked Vite frontend","0649f3c"],["FetalGuard-AI-v2","Correct the Node.js prerequisite for the dashboard frontend","04e1ca4"],["ajaia-docs","Label sharing controls and announce save and sharing feedback","86647ff"],["FetalGuard-AI","Check that history searches stay within batch and date filters","6b1f4a6"],["thecipher-dev.github.io","Use the current profile repository name in the portfolio index","18a33e9"],["privymedAI","Align the redaction API guide with hybrid v2 and its v1 fallback","3f5301d"],["Sign-language","Clarify Python compatibility and shell-specific setup in the demo guide","c3ede3c"]],"languages":["Python","Jupyter Notebook","JavaScript"],"weather":{"city":"Lahore","kind":"overcast","day":false,"temp":10,"hour":6,"minute":15}}</metadata>
+<metadata>{"commits":[["thecipher-dev","Add animated Lahore pixel room with hourly profile updates","a031a9e"],["FetalGuard-AI","Specify the Node.js versions supported by the locked Vite frontend","0649f3c"],["FetalGuard-AI-v2","Correct the Node.js prerequisite for the dashboard frontend","04e1ca4"],["ajaia-docs","Label sharing controls and announce save and sharing feedback","86647ff"],["FetalGuard-AI","Check that history searches stay within batch and date filters","6b1f4a6"],["thecipher-dev.github.io","Use the current profile repository name in the portfolio index","18a33e9"],["privymedAI","Align the redaction API guide with hybrid v2 and its v1 fallback","3f5301d"],["Sign-language","Clarify Python compatibility and shell-specific setup in the demo guide","c3ede3c"]],"languages":["Python","Jupyter Notebook","JavaScript"],"weather":{"city":"Lahore","kind":"overcast","day":true,"temp":16,"hour":12,"minute":45}}</metadata>
 </svg>
